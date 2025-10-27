@@ -1,3 +1,9 @@
+# Dependencies
 node_modules/
-db.js/
+
+# Database files
+db.js
 db.sql
+
+# Environment variables
+.env
